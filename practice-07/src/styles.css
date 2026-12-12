@@ -1,0 +1,25 @@
+:root { font-family: system-ui, sans-serif; color: #1e293b; background: #f1f5f9; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+section { background: white; padding: 20px; border-radius: 12px; margin: 16px 0; }
+label { display: block; margin-top: 12px; }
+input, select, button { font: inherit; padding: 8px; }
+input, select { max-width: 100%; }
+button { cursor: pointer; margin: 6px 8px 6px 0; }
+:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+ul { list-style: none; padding: 0; }
+li { border-bottom: 1px solid #cbd5e1; padding: 12px 0; overflow-wrap: anywhere; }
+.error, [role="alert"] { color: #b91c1c; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+header, li { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+h1, li div { flex:1; margin:0 }
+ul { background:white; padding:0 20px; border-radius:12px }
+small { display:block; margin-top:3px; color:#475569 }
+input,select,button { background:white; border:1px solid #cbd5e1; border-radius:7px; color:#203552 }
+button[aria-pressed=true], header button { background:#1846ad; color:white; border-color:#1846ad }
+input[type=checkbox] { width:21px; height:21px; accent-color:#007659 }
+li:last-child { border:0 }
+.actions + .actions { margin-top:6px }
+section { padding:12px 18px }
+button:hover { border-color:#1846ad }
