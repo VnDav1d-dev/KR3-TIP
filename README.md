@@ -1,5 +1,13 @@
 # КР3 по ТИП. React и API на Node.js
 
+## Отчёты по практическим работам
+
+- [ПР7. Создание компонентного интерфейса на React](practice-07/README.md)
+- [ПР8. Работа React-приложения с API](practice-08/README.md)
+- [ПР9. Создание собственного HTTP API](practice-09/README.md)
+
+## Проекты
+
 Три проекта на основе [заготовок курса TIP-JS](https://github.com/adyshkins/TIP-JS/tree/37fd64e6f09e728e60e6304d50eda07c398bbd1c/practices). Для запуска нужны Node.js 24 и npm. Команды ниже выполняются из корня репозитория.
 
 ## Что показать
